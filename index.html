@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시대인재 고2 화학반응의 세계 2학기 중간고사 대비반</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sidae: {
+                            navy: '#09090b', /* Near Black/Deepest Slate for Premium base */
+                            dark: '#18181b', /* Slightly lighter for cards */
+                            fuchsia: '#d946ef', /* Intense Fuchsia for Chemical Reactions */
+                            emerald: '#10b981', /* Bright Emerald for contrast/grade */
+                            fuchsiaDark: '#86198f'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #09090b;
+            color: #f8f9fa;
+        }
+        /* Dynamic Reaction Glow Background */
+        .hero-bg {
+            background: radial-gradient(circle at 15% 15%, rgba(217, 70, 239, 0.15) 0%, transparent 40%),
+                        radial-gradient(circle at 85% 85%, rgba(16, 185, 129, 0.12) 0%, transparent 40%),
+                        linear-gradient(135deg, #09090b 0%, #000000 100%);
+            border-bottom: 1px solid rgba(217, 70, 239, 0.2);
+        }
+        .text-glow-fuchsia {
+            text-shadow: 0 0 20px rgba(217, 70, 239, 0.6);
+        }
+        .text-glow-emerald {
+            text-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+        }
+        .card-dark {
+            background: linear-gradient(145deg, #18181b, #09090b);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        }
+        .accent-border-fuchsia {
+            position: relative;
+        }
+        .accent-border-fuchsia::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #d946ef, transparent);
+        }
+        .accent-border-emerald {
+            position: relative;
+        }
+        .accent-border-emerald::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #10b981, transparent);
+        }
+        .glass-badge {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(217, 70, 239, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased pb-16 selection:bg-fuchsia-900 selection:text-white">
+
+    <header class="hero-bg py-24 px-4 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto text-center space-y-6 relative z-10">
+            <!-- Badges -->
+            <div class="flex justify-center items-center space-x-3 mb-6">
+                <span class="px-4 py-1 bg-gradient-to-r from-fuchsia-700 to-fuchsia-500 text-white text-xs font-extrabold tracking-widest rounded-sm shadow-[0_0_15px_rgba(217,70,239,0.5)]">시대인재 목동</span>
+                <span class="px-4 py-1 glass-badge text-fuchsia-400 text-xs font-bold tracking-widest rounded-sm">CHEMICAL REACTIONS : ADVANCED</span>
+            </div>
+            
+            <!-- Main Title with Distinct Colors -->
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight">
+                <span class="text-sidae-emerald text-glow-emerald">고2</span> 
+                <span class="text-sidae-fuchsia text-glow-fuchsia">화학반응의 세계</span><br>
+                <span class="text-white text-4xl md:text-5xl mt-3 inline-block">2학기 중간고사 완벽 대비반</span>
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-400 font-light mt-6">
+                "1등 과학, 결과가 다른 선택" &mdash; <span class="text-white font-bold">차병건 선생님</span>
+            </p>
+
+            <!-- Call to Action Button -->
+            <div class="mt-10">
+                <a href="tel:010-4491-5246" class="inline-flex items-center px-8 py-4 bg-gradient-to-r from-fuchsia-600 to-pink-500 text-white font-extrabold text-lg rounded-full shadow-[0_0_25px_rgba(217,70,239,0.4)] hover:shadow-[0_0_40px_rgba(217,70,239,0.7)] transition-all duration-300 transform hover:-translate-y-1">
+                    <i class="fas fa-phone-alt mr-3 text-xl"></i> 수업 문의 및 신청하기
+                </a>
+                <p class="text-sm text-gray-500 mt-3 font-medium"><i class="fas fa-info-circle mr-1"></i>버튼을 누르면 010-4491-5246으로 바로 연결됩니다.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 -mt-10 relative z-20 space-y-12">
+        
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="card-dark p-6 rounded-2xl flex items-center space-x-5 hover:-translate-y-1 transition-transform duration-300 accent-border-emerald">
+                <div class="bg-emerald-950 p-4 rounded-xl text-sidae-emerald border border-emerald-800">
+                    <i class="far fa-clock text-2xl"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-emerald-400 font-bold mb-1">수업 시간</p>
+                    <p class="font-bold text-lg text-white">수요일 PM 6:30-9:30</p>
+                    <p class="text-xs text-gray-500 mt-1">8/26 ~ 9/23 진행</p>
+                </div>
+            </div>
+            <div class="card-dark p-6 rounded-2xl flex items-center space-x-5 hover:-translate-y-1 transition-transform duration-300 accent-border-fuchsia">
+                <div class="bg-fuchsia-950/50 p-4 rounded-xl text-sidae-fuchsia border border-fuchsia-900/50">
+                    <i class="fas fa-layer-group text-2xl"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-fuchsia-400 font-bold mb-1">총 회차</p>
+                    <p class="font-bold text-lg text-white">정규 5회 + 직전보강 1회</p>
+                    <p class="text-xs text-sidae-fuchsia font-bold mt-1 shadow-sm">🚨 필수 클리닉 2회 이상 진행</p>
+                </div>
+            </div>
+            <div class="card-dark p-6 rounded-2xl flex items-center space-x-5 hover:-translate-y-1 transition-transform duration-300 border-t border-gray-800">
+                <div class="bg-gray-800 p-4 rounded-xl text-gray-300 border border-gray-700">
+                    <i class="fas fa-book-open text-2xl"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-gray-400 font-bold mb-1">교재 안내</p>
+                    <p class="font-bold text-[15px] text-white">화학 반응의 세계 ADVANCED</p>
+                    <p class="text-xs text-gray-500 mt-1">사고를 완성하다 (20,000원)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-3xl p-8 md:p-12 relative overflow-hidden border border-gray-800">
+            <!-- Background Decoration -->
+            <div class="absolute -right-10 -bottom-10 opacity-[0.03]">
+                <i class="fas fa-flask text-[20rem] text-sidae-fuchsia"></i>
+            </div>
+            
+            <div class="text-center max-w-3xl mx-auto mb-12 relative z-10">
+                <div class="inline-block px-3 py-1 bg-fuchsia-950/30 border border-fuchsia-600/30 text-fuchsia-400 text-xs font-bold rounded-full mb-4">INTENSIVE TRAINING</div>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">
+                    개정화학 100점을 위한<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-sidae-emerald to-sidae-fuchsia">초고강도 통제 문풀 시스템</span>
+                </h2>
+                <p class="text-gray-400 text-lg">"새로운 과정이지만 내용은 그대로, 킬러 파트 고난이도 풀이가 압도적으로 강화됩니다."</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10">
+                <!-- Highlight 1: Premium Problem Solving -->
+                <div class="bg-black/50 p-8 rounded-2xl border border-gray-800 hover:border-sidae-fuchsia/50 transition-colors">
+                    <div class="w-12 h-12 bg-fuchsia-900/50 rounded-full flex items-center justify-center text-sidae-fuchsia mb-6 shadow-[0_0_15px_rgba(217,70,239,0.3)]">
+                        <i class="fas fa-bolt text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">고난이도 문풀 & 바풀빠풀 TOOL</h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        개정화학 반응의 세계 파트(<strong class="text-sidae-fuchsia">산·염기, 중화적정, 산화환원, 완충용액</strong>)는 킬러, 준킬러 계산 문항이 집중적으로 출제됩니다.<br>
+                        따라서 <strong>초고강도 고난이도 문제 풀이 적용 연습</strong>이 심도 있게 진행됩니다.
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li><i class="fas fa-check text-sidae-fuchsia mr-2"></i>수능 화학 검증된 '바른풀이 빠른풀이' 스킬 완벽 전수</li>
+                        <li><i class="fas fa-check text-sidae-fuchsia mr-2"></i>실제 인강에 공급되는 [솔베이에듀 제작 심화 문항] 제공</li>
+                    </ul>
+                </div>
+
+                <!-- Highlight 2: Premium Clinics -->
+                <div class="bg-black/50 p-8 rounded-2xl border border-gray-800 hover:border-sidae-emerald/50 transition-colors">
+                    <div class="w-12 h-12 bg-emerald-900/30 rounded-full flex items-center justify-center text-sidae-emerald mb-6 shadow-[0_0_15px_rgba(16,185,129,0.2)]">
+                        <i class="fas fa-user-shield text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">빈틈없는 독한 밀착 관리</h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        개념에 대한 확실한 이해도가 요구되며, <strong class="text-sidae-emerald">이해도 부족 시 강제 클리닉</strong>이 가차 없이 진행됩니다. 문제 풀이 시간 확보를 위해 필수 클리닉을 2회 이상 강제합니다.
+                    </p>
+                    <ul class="text-sm text-gray-400 space-y-2">
+                        <li><i class="fas fa-check text-sidae-emerald mr-2"></i>과제 상태 중간 점검 및 링크 테스트 상시 진행</li>
+                        <li><i class="fas fa-check text-sidae-emerald mr-2"></i>매시간 개별 맞춤형 오답노트로 완벽한 약점 정복</li>
+                        <li><i class="fas fa-check text-sidae-emerald mr-2"></i>주 3회 이상 학부모님께 학습상태 문자 발송</li>
+                    </ul>
+                </div>
+
+                <!-- Video Test Warning Box -->
+                <div class="md:col-span-2 bg-gradient-to-r from-gray-900 to-black p-6 rounded-2xl border-l-4 border-red-600 flex items-start space-x-4">
+                    <i class="fas fa-exclamation-triangle text-red-500 text-2xl mt-1"></i>
+                    <div>
+                        <h4 class="text-lg font-bold text-white mb-2">타협 없는 보강 영상 시청 테스트</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            녹화 영상은 제공되나, 동영상 시청만으로 끝나지 않습니다.<br>
+                            <strong class="text-gray-200">시청 후 테스트를 반드시 진행하며, 미통과 시 클리닉 시간에 학원 등원 후 재시청 및 재테스트를 무조건 진행합니다.</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-dark rounded-3xl p-8 md:p-12 border border-gray-800">
+            <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 pb-4 border-b border-gray-800">
+                <h2 class="text-2xl md:text-3xl font-bold text-white flex items-center">
+                    <i class="fas fa-calendar-check text-sidae-fuchsia mr-3"></i> 화학반응의 세계 주차별 진도
+                </h2>
+                <span class="text-sm text-fuchsia-400 mt-2 md:mt-0 px-3 py-1 bg-fuchsia-950/20 rounded-full border border-fuchsia-900/30">
+                    *2026학년도 2학기 기준
+                </span>
+            </div>
+            
+            <div class="overflow-x-auto rounded-xl border border-gray-800">
+                <table class="min-w-full text-sm text-left">
+                    <thead class="text-xs text-gray-500 uppercase bg-black">
+                        <tr>
+                            <th scope="col" class="px-6 py-4 font-bold w-[25%]">회차 (날짜)</th>
+                            <th scope="col" class="px-6 py-4 font-bold">진도 및 핵심 학습 내용</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-800 text-gray-300 bg-[#0c0c0e]">
+                        <tr class="hover:bg-gray-900 transition-colors">
+                            <td class="px-6 py-5 font-bold text-white">1회차 (8/26 수)</td>
+                            <td class="px-6 py-5 text-base">산과 염기 / 중화적정(1)</td>
+                        </tr>
+                        <!-- Highlighted Problem Solving Rows -->
+                        <tr class="bg-fuchsia-950/20 border-l-4 border-sidae-fuchsia">
+                            <td class="px-6 py-5 font-bold text-sidae-fuchsia">
+                                <i class="fas fa-fire-alt mr-2"></i> 2회차 (9/2 수)
+                            </td>
+                            <td class="px-6 py-5">
+                                <span class="font-bold text-white text-base block mb-1">중화적정(2) / 문풀 정복 시간 Ⅰ : 산,염기 중화적정</span>
+                                <span class="text-xs text-fuchsia-300 bg-fuchsia-900/40 px-2 py-1 rounded">[바풀빠풀 TOOL 적용 연습] / [심화 문항 풀이]</span>
+                            </td>
+                        </tr>
+                        <tr class="hover:bg-gray-900 transition-colors">
+                            <td class="px-6 py-5 font-bold text-white">3회차 (9/9 수)</td>
+                            <td class="px-6 py-5 text-base">완충용액</td>
+                        </tr>
+                        <tr class="bg-fuchsia-950/20 border-l-4 border-sidae-fuchsia">
+                            <td class="px-6 py-5 font-bold text-sidae-fuchsia">
+                                <i class="fas fa-fire-alt mr-2"></i> 4회차 (9/16 수)
+                            </td>
+                            <td class="px-6 py-5">
+                                <span class="font-bold text-white text-base block mb-1">산화환원 / 문풀 정복 시간 Ⅱ : 완충용액, 산화환원</span>
+                                <span class="text-xs text-fuchsia-300 bg-fuchsia-900/40 px-2 py-1 rounded">[바풀빠풀 TOOL 적용 연습] / [심화 문항 풀이]</span>
+                            </td>
+                        </tr>
+                        <tr class="bg-fuchsia-950/20 border-l-4 border-sidae-fuchsia">
+                            <td class="px-6 py-5 font-bold text-sidae-fuchsia">
+                                <i class="fas fa-fire-alt mr-2"></i> 5회차 (9/23 수)
+                            </td>
+                            <td class="px-6 py-5">
+                                <span class="font-bold text-white text-base block mb-1">문풀 정복 시간 Ⅲ : 전체 범위 심화 문항 풀이 완성</span>
+                                <span class="text-xs text-gray-400 bg-black border border-gray-800 px-2 py-1 rounded">실전 모의고사 연습</span>
+                            </td>
+                        </tr>
+                        <tr class="bg-gray-900 border-t border-gray-700">
+                            <td class="px-6 py-5 font-bold text-sidae-emerald">6회차 (직전보강)</td>
+                            <td class="px-6 py-5 font-semibold text-gray-200">
+                                주요 개념 정리 / 암기 포인트 반복 암기 / [1st SCIENCE 솔베이 실전 모의고사]
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mt-16 mb-12 text-center space-y-6">
+            <h3 class="text-xl md:text-2xl font-bold text-gray-400 tracking-wide">
+                "어제의 오답을 오늘의 정답으로"
+            </h3>
+            <p class="text-gray-500">새로운 개정화학, 수능 화학 강사의 초고난이도 훈련으로 가장 확실한 100점을 만듭니다.</p>
+            
+            <div class="relative inline-block mt-8 p-10 bg-gradient-to-br from-[#0c0c0e] to-[#050505] border border-gray-800 rounded-2xl shadow-[0_0_50px_rgba(217,70,239,0.1)] w-full md:w-3/4 overflow-hidden group">
+                <!-- Background glow effect on hover -->
+                <div class="absolute inset-0 bg-gradient-to-r from-sidae-fuchsia/0 via-sidae-fuchsia/5 to-sidae-emerald/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                
+                <i class="fas fa-quote-left text-4xl absolute top-6 left-6 text-gray-800"></i>
+                <p class="text-3xl md:text-5xl font-extrabold tracking-widest text-white relative z-10 pt-6 pb-6 leading-tight">
+                    노력에는 <br class="md:hidden"><span class="text-transparent bg-clip-text bg-gradient-to-r from-sidae-fuchsia to-fuchsia-300 text-glow-fuchsia">재능</span>이 필요 없다
+                </p>
+                <i class="fas fa-quote-right text-4xl absolute bottom-6 right-6 text-gray-800"></i>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
